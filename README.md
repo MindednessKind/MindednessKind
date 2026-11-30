@@ -46,7 +46,6 @@ I'm a cybersecurity undergraduate (Class of 2024) and a CTF player on **SU-TEAM*
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| [**webshell**](https://github.com/MindednessKind/webshell) | Route A webshell toolkit: JWE + ratchet, multi-platform, Tomcat memshell | `C` |
 | [**fpscan**](https://github.com/MindednessKind/fpscan) | Fast port scanner with service/WAF fingerprinting and a proxy pool | `Go` |
 | [**dscan**](https://github.com/MindednessKind/dscan) | Directory / JS / Swagger discovery with normalized JSON output | `Go` |
 | [**fprint**](https://github.com/MindednessKind/fprint) | Standalone web fingerprinting with custom rules + Wappalyzer | `Go` |
