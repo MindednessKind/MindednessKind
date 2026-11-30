@@ -1,27 +1,32 @@
 <div align="center">
 
-# 你好，我是 Mindedness 👋
+# Hi there, I'm Mindedness 👋
 
-**安全研究者 · 安全工具开发者**
+**PWN & Reverse Engineer · CTFer @ [SU-TEAM](https://su-team.cn)**
 
 `Pwn` · `Reverse Engineering` · `Web Security` · `Go & Python`
 
 [![Blog](https://img.shields.io/badge/Blog-blog.mindedness.top-0ea5e9?style=flat-square&logo=rss&logoColor=white)](https://blog.mindedness.top)
-[![GitHub](https://img.shields.io/badge/GitHub-MindednessKind-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MindednessKind)
+[![SU-TEAM](https://img.shields.io/badge/CTF-SU--TEAM-7c3aed?style=flat-square)](https://su-team.cn)
+[![Email](https://img.shields.io/badge/Email-mindednesskind@gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mindednesskind@gmail.com)
 
 </div>
 
 ---
 
-## 🧭 关于我
+## 🧭 About Me
 
-- 🔭 专注 **二进制安全** 与 **Web 安全**：漏洞挖掘、Pwn、逆向分析与利用
-- 🛠️ 喜欢把重复劳动沉淀成工具：用 **Go** 写高性能扫描器，用 **Python** 写 PoC 与自动化
-- 🤖 在探索 AI Agent / MCP 在安全场景中的工程化落地
-- 📝 在 [blog.mindedness.top](https://blog.mindedness.top) 记录学习笔记与踩坑
-- 🌱 正在补 **Rust** 与底层系统知识
+I'm a cybersecurity undergraduate (Class of 2024) and a CTF player on **SU-TEAM**, focusing on **binary exploitation (Pwn)** and **reverse engineering**. I like turning repetitive security work into tools — high-performance scanners in **Go**, PoCs and automation in **Python**.
 
-## 🧰 技术栈
+- 🏴 CTF player @ [SU-TEAM](https://su-team.cn) — Pwn & Reverse
+- 🎓 Cybersecurity major, Class of 2024
+- 🧠 Also known as **M1ndless**
+- 🛠️ Building security tooling with Go & Python
+- 🤖 Exploring AI agents / MCP in security workflows
+- 📝 Writing notes at [blog.mindedness.top](https://blog.mindedness.top)
+- 🌱 Currently digging into Rust and low-level systems
+
+## 🧰 Tech Stack
 
 <div align="center">
 
@@ -37,18 +42,18 @@
 
 </div>
 
-## 🚀 精选项目
+## 🚀 Featured Projects
 
-| 项目 | 简介 | 技术 |
+| Project | Description | Stack |
 | --- | --- | --- |
-| [**webshell**](https://github.com/MindednessKind/webshell) | Route A webshell 工具集：JWE + ratchet，多平台，Tomcat memshell | `C` |
-| [**fpscan**](https://github.com/MindednessKind/fpscan) | 快速端口扫描 + 服务/WAF 指纹 + 代理池 | `Go` |
-| [**dscan**](https://github.com/MindednessKind/dscan) | 目录 / JS / Swagger 发现，统一 JSON 输出 | `Go` |
-| [**fprint**](https://github.com/MindednessKind/fprint) | 独立 Web 指纹识别：自定义规则 + Wappalyzer | `Go` |
-| [**subenum**](https://github.com/MindednessKind/subenum) | 子域名枚举：被动源 + 字典 + DNS 泛解析过滤 | `Python` |
-| [**poclib**](https://github.com/MindednessKind/poclib) | PoC 库 CLI / MCP：SQLite 索引 + CVE 知识 | `Python` |
-| [**PwnInitialTools**](https://github.com/MindednessKind/PwnInitialTools) | pwn 环境一键配置（Ubuntu 24.04 LTS） | `Shell` |
-| [**MyPwnTools**](https://github.com/MindednessKind/MyPwnTools) | pwn 常用脚本与工具集 | `Python` |
+| [**webshell**](https://github.com/MindednessKind/webshell) | Route A webshell toolkit: JWE + ratchet, multi-platform, Tomcat memshell | `C` |
+| [**fpscan**](https://github.com/MindednessKind/fpscan) | Fast port scanner with service/WAF fingerprinting and a proxy pool | `Go` |
+| [**dscan**](https://github.com/MindednessKind/dscan) | Directory / JS / Swagger discovery with normalized JSON output | `Go` |
+| [**fprint**](https://github.com/MindednessKind/fprint) | Standalone web fingerprinting with custom rules + Wappalyzer | `Go` |
+| [**subenum**](https://github.com/MindednessKind/subenum) | Subdomain enumeration: passive sources + wordlists + DNS wildcard filtering | `Python` |
+| [**poclib**](https://github.com/MindednessKind/poclib) | PoC library CLI / MCP with a SQLite index and CVE knowledge | `Python` |
+| [**PwnInitialTools**](https://github.com/MindednessKind/PwnInitialTools) | One-shot pwn environment setup for Ubuntu 24.04 LTS | `Shell` |
+| [**MyPwnTools**](https://github.com/MindednessKind/MyPwnTools) | Collection of pwn scripts and utilities | `Python` |
 
 ## 📊 GitHub
 
@@ -61,11 +66,13 @@
 
 </div>
 
-## 📫 找到我
+## 📫 Contact
 
 - 🌐 Blog: [blog.mindedness.top](https://blog.mindedness.top)
-- 💬 GitHub: [@MindednessKind](https://github.com/MindednessKind)
-- ✉️ 交流 / 合作：欢迎通过 GitHub Issues 或博客留言
+- ✉️ Email: [mindednesskind@gmail.com](mailto:mindednesskind@gmail.com)
+- 💬 QQ: FallenMind
+- 🐙 GitHub: [@MindednessKind](https://github.com/MindednessKind)
+- 🚩 CTF team: [SU-TEAM](https://su-team.cn)
 
 ---
 
